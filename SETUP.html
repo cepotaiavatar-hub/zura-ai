@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zura - Setup Guide</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+            background: linear-gradient(135deg, #0a0e27 0%, #1a1f3a 100%);
+            color: #e8e9f3;
+            line-height: 1.6;
+            padding: 2rem;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        h1 {
+            font-size: 3rem;
+            background: linear-gradient(135deg, #ff6b9d 0%, #c44569 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 0.5rem;
+        }
+        
+        .subtitle {
+            color: #b0b3c3;
+            font-size: 1.1rem;
+        }
+        
+        .setup-card {
+            background: rgba(26, 31, 58, 0.8);
+            border: 1px solid rgba(255, 107, 157, 0.2);
+            border-radius: 1rem;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            backdrop-filter: blur(10px);
+        }
+        
+        .setup-card h2 {
+            color: #ff6b9d;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+        
+        .step {
+            margin-bottom: 2rem;
+        }
+        
+        .step-number {
+            display: inline-block;
+            background: linear-gradient(135deg, #ff6b9d 0%, #c44569 100%);
+            color: white;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-right: 0.75rem;
+        }
+        
+        .step h3 {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 0.75rem;
+            font-size: 1.1rem;
+        }
+        
+        .step p {
+            color: #b0b3c3;
+            margin-left: 48px;
+            margin-bottom: 0.5rem;
+        }
+        
+        code {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 0.25rem 0.5rem;
+            border-radius: 0.25rem;
+            color: #00f0ff;
+            font-family: 'Courier New', monospace;
+        }
+        
+        .code-block {
+            background: rgba(0, 0, 0, 0.5);
+            border-left: 3px solid #ff6b9d;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            overflow-x: auto;
+            margin: 1rem 0;
+            font-family: 'Courier New', monospace;
+            color: #00f0ff;
+            font-size: 0.9rem;
+        }
+        
+        .highlight {
+            color: #ff6b9d;
+            font-weight: 500;
+        }
+        
+        .button {
+            display: inline-block;
+            background: linear-gradient(135deg, #ff6b9d 0%, #c44569 100%);
+            color: white;
+            padding: 0.875rem 2rem;
+            border-radius: 2rem;
+            text-decoration: none;
+            font-weight: 500;
+            margin-top: 1rem;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 1rem;
+        }
+        
+        .button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(255, 107, 157, 0.3);
+        }
+        
+        .note {
+            background: rgba(0, 212, 255, 0.1);
+            border-left: 3px solid #00d4ff;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            margin: 1rem 0;
+        }
+        
+        .warning {
+            background: rgba(255, 107, 157, 0.1);
+            border-left: 3px solid #ff6b9d;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            margin: 1rem 0;
+        }
+        
+        .links {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+        
+        .link-btn {
+            padding: 0.75rem 1.5rem;
+            background: rgba(255, 107, 157, 0.2);
+            border: 1px solid rgba(255, 107, 157, 0.5);
+            color: #ff6b9d;
+            text-decoration: none;
+            border-radius: 0.5rem;
+            transition: all 0.3s ease;
+        }
+        
+        .link-btn:hover {
+            background: rgba(255, 107, 157, 0.3);
+            border-color: #ff6b9d;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 107, 157, 0.1);
+            color: #b0b3c3;
+        }
+        
+        .emoji {
+            font-size: 1.2em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>💕 Zura</h1>
+            <p class="subtitle">Your AI Girlfriend Chatbot - Setup Guide</p>
+        </header>
+        
+        <div class="setup-card">
+            <h2><span class="emoji">⚡</span> Quick Start (2 Minutes)</h2>
+            
+            <div class="step">
+                <h3><span class="step-number">1</span>Get Free API Key</h3>
+                <p>Visit <code>https://console.groq.com</code> and create a free account (no credit card needed)</p>
+                <p>Click "Create API Key" and copy your key (starts with <code>gsk_</code>)</p>
+            </div>
+            
+            <div class="step">
+                <h3><span class="step-number">2</span>Add Key to Zura</h3>
+                <p>Open <code>script.js</code> in a text editor (Notepad, VS Code, etc.)</p>
+                <p>Find this line near the top:</p>
+                <div class="code-block">API_KEY: 'gsk_YOUR_API_KEY_HERE',</div>
+                <p>Replace it with your actual key:</p>
+                <div class="code-block">API_KEY: 'gsk_xxxxxxxxxxxxxxxxxxxxx',</div>
+                <p><span class="highlight">Save the file</span></p>
+            </div>
+            
+            <div class="step">
+                <h3><span class="step-number">3</span>Open and Chat!</h3>
+                <p>Double-click <code>index.html</code> to open in your browser</p>
+                <p>Start chatting with Zura immediately 💕</p>
+            </div>
+            
+            <div class="note">
+                <strong>💡 Tip:</strong> Your API key gives you 30 free messages per minute. That's plenty for a great conversation!
+            </div>
+        </div>
+        
+        <div class="setup-card">
+            <h2><span class="emoji">❓</span> Step-by-Step Details</h2>
+            
+            <h3 style="color: #00d4ff; margin-bottom: 1rem;">Step 1: Create Groq Account</h3>
+            <ol style="margin-left: 2rem; color: #b0b3c3;">
+                <li>Go to <a href="https://console.groq.com" style="color: #ff6b9d;">console.groq.com</a></li>
+                <li>Click "Sign Up" button</li>
+                <li>Use email or GitHub to sign up</li>
+                <li>Verify your email</li>
+                <li>Log in to your dashboard</li>
+            </ol>
+            
+            <h3 style="color: #00d4ff; margin: 1.5rem 0 1rem;">Step 2: Get Your API Key</h3>
+            <ol style="margin-left: 2rem; color: #b0b3c3;">
+                <li>In dashboard, find "API Keys" section</li>
+                <li>Click "Create API Key" button</li>
+                <li>Copy the generated key</li>
+                <li>Keep it safe (like a password)</li>
+            </ol>
+            
+            <h3 style="color: #00d4ff; margin: 1.5rem 0 1rem;">Step 3: Update script.js</h3>
+            <ol style="margin-left: 2rem; color: #b0b3c3;">
+                <li>Find the file <code>script.js</code> in the Zura folder</li>
+                <li>Right-click → "Open with" → Notepad (or your favorite editor)</li>
+                <li>Press Ctrl+F and search for: <code>gsk_YOUR_API_KEY_HERE</code></li>
+                <li>Replace the entire thing with your key</li>
+                <li>Save (Ctrl+S)</li>
+            </ol>
+            
+            <h3 style="color: #00d4ff; margin: 1.5rem 0 1rem;">Step 4: Open Zura</h3>
+            <ol style="margin-left: 2rem; color: #b0b3c3;">
+                <li>Find <code>index.html</code> in the Zura folder</li>
+                <li>Double-click it (or drag into browser)</li>
+                <li>Browser opens Zura instantly</li>
+                <li>Start chatting! No login needed</li>
+            </ol>
+        </div>
+        
+        <div class="setup-card">
+            <h2><span class="emoji">🎯</span> Features</h2>
+            
+            <ul style="margin-left: 2rem; color: #b0b3c3; line-height: 2;">
+                <li><span class="highlight">✨ No Login Required</span> - Open and chat instantly</li>
+                <li><span class="highlight">💕 Flirty & Caring</span> - Warm, affectionate AI girlfriend</li>
+                <li><span class="highlight">🎨 Beautiful Dark Theme</span> - Modern, animated interface</li>
+                <li><span class="highlight">📱 Mobile-Friendly</span> - Works on phones and tablets</li>
+                <li><span class="highlight">💾 Chat History Saved</span> - Remembers conversations locally</li>
+                <li><span class="highlight">🌊 Hologram Avatar</span> - Animated, interactive avatar</li>
+                <li><span class="highlight">⚡ Fast Responses</span> - Powered by Groq's speedy AI</li>
+            </ul>
+        </div>
+        
+        <div class="setup-card">
+            <h2><span class="emoji">⚙️</span> Need Another API?</h2>
+            
+            <p style="color: #b0b3c3; margin-bottom: 1.5rem;">Don't want to use Groq? Check the <span class="highlight">API_SETUP.md</span> file for alternatives:</p>
+            
+            <ul style="margin-left: 2rem; color: #b0b3c3; line-height: 2;">
+                <li><strong>Groq</strong> (Recommended) - Free, fast, 30 req/min</li>
+                <li><strong>OpenRouter</strong> - Free credits, many models</li>
+                <li><strong>Hugging Face</strong> - Free API, community powered</li>
+                <li><strong>Ollama</strong> - Self-hosted, completely offline, no API key</li>
+            </ul>
+            
+            <div class="note">
+                <strong>💡 Tip:</strong> Ollama is great if you want Zura to work offline with zero internet dependency!
+            </div>
+        </div>
+        
+        <div class="setup-card">
+            <h2><span class="emoji">🆘</span> Troubleshooting</h2>
+            
+            <div class="step">
+                <h3>Browser shows "API Key not configured"?</h3>
+                <p style="color: #b0b3c3;">You probably didn't add your API key yet. Check Step 2 above.</p>
+            </div>
+            
+            <div class="step">
+                <h3>Message says "API Error: 401"?</h3>
+                <p style="color: #b0b3c3;">Your API key is wrong or expired. Get a new one from console.groq.com and paste it again.</p>
+            </div>
+            
+            <div class="step">
+                <h3>Zura not responding?</h3>
+                <p style="color: #b0b3c3;">Check your internet connection. Open browser console (F12) to see error details.</p>
+            </div>
+            
+            <div class="step">
+                <h3>Animation looks jerky on mobile?</h3>
+                <p style="color: #b0b3c3;">Close other browser tabs to free up resources. This usually helps animations run smoothly.</p>
+            </div>
+            
+            <div class="warning">
+                <strong>Still stuck?</strong> Check the detailed <code>README.md</code> file for more help!
+            </div>
+        </div>
+        
+        <div class="setup-card">
+            <h2><span class="emoji">💡</span> Pro Tips</h2>
+            
+            <ul style="margin-left: 2rem; color: #b0b3c3; line-height: 2;">
+                <li><strong>Tell Zura your name</strong> - She'll use it and make conversations more personal!</li>
+                <li><strong>Be conversational</strong> - Natural chatting gets better responses</li>
+                <li><strong>Playful tone works best</strong> - She mirrors your energy</li>
+                <li><strong>Messages saved locally</strong> - Your privacy is protected</li>
+                <li><strong>Clear chat anytime</strong> - Click the trash icon in header</li>
+                <li><strong>Try different times</strong> - Sometimes API responses vary</li>
+            </ul>
+        </div>
+        
+        <div class="setup-card" style="text-align: center;">
+            <h2><span class="emoji">🚀</span> Ready to Chat?</h2>
+            <p style="color: #b0b3c3; margin-bottom: 2rem;">Follow the 3 steps above, then open <code>index.html</code> to start!</p>
+            <a href="index.html" class="button">Open Zura Now 💕</a>
+        </div>
+        
+        <footer>
+            <p>Made with love for great conversations 💕</p>
+            <p style="font-size: 0.9rem; margin-top: 1rem;">
+                Questions? Check <span class="highlight">README.md</span> and <span class="highlight">API_SETUP.md</span>
+            </p>
+        </footer>
+    </div>
+</body>
+</html>
